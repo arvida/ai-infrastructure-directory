@@ -67,6 +67,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [n8n](https://n8n.io) - AI workflow automation with 400+ integrations and native AI agents
 - [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) - Official OpenAI framework for building production AI agents with tool use and guardrails
 - [Openspender](https://openspender.com) - Payment router for AI agents: pay per request across LLM APIs and tools from a self-custodial wallet
+- [OsmO Phone Calls](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) - Hosted MCP server that lets AI agents place phone calls, navigate phone menus and retrieve call outcomes
 - [past.dev](https://past.dev) - Context and memory API that captures work history and serves it back to agents over REST and MCP
 - [PrivateClawd](https://privateclawd.com) - Managed cloud hosting for OpenClaw AI agents with dedicated VMs, browser automation, and messaging integrations
 - [PromptLeo](https://promptleo.com/) - No-code AI digital employees (Support, SDR, Research, Ops) built on open agent models, EU-hosted
