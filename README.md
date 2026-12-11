@@ -217,6 +217,7 @@ The tools and frameworks providing the foundation for AI development offer pract
 - [AGNT](https://agnt.gg) - Local-first desktop workspace for building and running agents, with visual workflows, memory and MCP connections
 - [Anycloud](https://anycloud.sh/) - CLI and Python SDK for running AI jobs, services and VMs across your own AWS, Azure, GCP, Lambda and Vast accounts
 - [Atomic Chat](https://atomic.chat) - Open-source local AI chat app for running open-weight models on desktop and mobile
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - Apache-2.0 Python add-on for running DFlash2 recurrent-state replay and tree verification in SGLang on NVIDIA CUDA
 - [Burr](https://burr.apache.org/) - Build stateful AI agents and applications as state machines, with a built-in tracing UI
 - [CC Switch](https://ccswitch.co/) - Open-source desktop manager and local router for AI coding tools
 - [CloudPloy](https://cloudploy.com) - MCP server that lets a coding agent deploy apps to your own servers or cloud account
