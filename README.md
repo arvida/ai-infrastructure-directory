@@ -461,6 +461,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Vora Compute](https://voracompute.com/inference) - Flat-rate inference on open models served from Europe, through a chat app and an API
 - [Voyage AI](https://www.voyageai.com/) - Embedding and reranker models for RAG retrieval quality, from MongoDB
 - [Vynaris](https://vynaris.com) - OpenAI-compatible gateway that routes each request to a smaller model and returns a cost receipt
+- [WAMO 万模汇](https://aiwmh.com/) - OpenAI-compatible model API gateway with a public pricing catalog and bilingual first-call documentation.
 - [WAYSCloud](https://wayscloud.no) - Norwegian cloud platform with an LLM inference API running open-weight models in Norway
 - [Wiro AI](https://wiro.ai) - One API for image, video, audio and LLM models, billed per run from a prepaid balance
 - [Xinference](https://xinference.co) - Open-source inference engine for 300+ open models, plus a hosted API and managed GPUs served from Australia
