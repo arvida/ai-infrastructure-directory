@@ -59,6 +59,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Browser Use](https://browser-use.com) - Open-source library and hosted cloud browsers that let AI agents automate websites
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for AI agents with stealth mode, proxies, and session management
 - [Burr](https://burr.apache.org/) - Build stateful AI agents and applications as state machines, with a built-in tracing UI
+- [CADground](https://github.com/flatlogic/cadground) - Open-source 3D agent harness with a virtual camera, measurements and editable CAD tools for working with real-world scans
 - [Catena](https://catena.com) - Governance and banking for AI agents: per-agent identities, spending policies, approvals and an audit trail
 - [ChatBotKit](https://chatbotkit.com) - Platform for building AI agents and deploying them across web, Slack, Discord, WhatsApp, and Telegram
 - [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) - Build production agents with the same tools and agent loop that power Claude Code
