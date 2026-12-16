@@ -355,6 +355,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Hostnot GPU](https://hostnotgpu.ae) - On-demand GPU cloud with serverless inference and wallet-based billing
 - [HostYourAI](https://hostyourai.com) - EU-hosted inference router with OpenAI and Anthropic drop-in compatibility, plus dedicated vLLM instances
 - [Hyperstack](https://www.hyperstack.cloud) - On-demand cloud GPU platform for AI and ML workloads with per-minute billing
+- [iAgent](https://ai.iagent.dev/) - Metered API gateway for Codex and Claude Code with OpenAI Responses and Anthropic Messages support and per-request cost breakdowns
 - [Inception Mercury Decide](https://docs.inceptionlabs.ai/capabilities/decisions) - Inception's decision model: yes/no probabilities, categorical choices and ordinal scores over text, JSON and images
 - [Inceptron](https://www.inceptron.io) - EU-hosted LLM inference with an in-house compiler: serverless open-weight model APIs and dedicated GPU deployments
 - [Infer by Flow7](https://infer.flow7.org/) - AI gateway for coding agents with Responses, Chat Completions and Messages APIs
