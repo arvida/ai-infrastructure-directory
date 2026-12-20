@@ -437,6 +437,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Sayob](https://sayob.com) - Dedicated NVIDIA DGX Spark machines rented by the month in Frankfurt, Germany
 - [ScaleDown Classify-1](https://scaledown.ai/) - Jev-compatible decision API for classification: label probabilities over text, images and documents up to 1M tokens
 - [Scaleway](https://www.scaleway.com/en/generative-apis/) - European serverless AI inference APIs, 100% hosted in Europe
+- [SealedIn](https://sealedin.ai) - Privacy-focused OpenAI- and Anthropic-compatible AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP discovery
 - [SGLang](https://docs.sglang.ai/) - High-performance open-source serving framework for LLMs and multimodal models
 - [SiliconFlow](https://siliconflow.com) - OpenAI-compatible API serving 200+ open-source LLM and multimodal models
 - [SimpleLLM](https://simplellm.eu) - OpenAI-compatible API for open-weight models, hosted only in EU data centres
