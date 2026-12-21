@@ -321,6 +321,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Coral Bricks](https://coralbricks.ai) - OpenAI-compatible inference for coding and research agents, serving DeepSeek V4.1 Flash in three speed tiers
 - [CoreHu](https://corehu.com) - GPU rental marketplace with per-second billing, from RTX cards to A100, H100 and H200
 - [CoreWeave](https://www.coreweave.com) - GPU cloud infrastructure built for large-scale AI training and inference workloads
+- [Manifest](https://manifest.build) - Open-source LLM router with OpenAI- and Anthropic-compatible endpoints, model fallbacks, request logging, and per-key spending limits
 - [Cortecs AI](https://cortecs.ai) - European AI inference gateway with smart routing across EU providers
 - [Cyfuture AI](https://cyfuture.ai) - Hourly NVIDIA GPU rental from V100 to H100 and B300, with capacity in India, the US and the EU
 - [Decision Models](https://decisionmodels.io) - Hosted open decision models behind a Jev-compatible API, with an EU-only tier and a lower-cost Peer-to-Peer tier
