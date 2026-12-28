@@ -138,6 +138,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Skyvern](https://www.skyvern.com) - Open-source browser agent that logs in, fills forms and downloads files on websites with no API
 - [SLNG](https://slng.ai) - Voice agent infrastructure that routes across STT, TTS and LLM providers with region-pinned execution
 - [Smolagents](https://huggingface.co/docs/smolagents) - Lightweight Python agent framework from Hugging Face where agents write Python code instead of JSON tool calls
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Hosted MCP server for agents to draft, schedule and publish social posts via OAuth
 - [Solari](https://www.getsolari.com) - Cloud browsers, code sandboxes and Linux desktops for AI agents behind one API
 - [SpecStream](https://specstream.ai) - Web search and page extraction API for agents, with sources on every answer
 - [Stagehand](https://www.stagehand.dev) - AI-powered browser automation framework with natural language actions, extraction, and observation
