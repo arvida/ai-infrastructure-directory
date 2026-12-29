@@ -47,6 +47,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [AgentWorks](https://agent-works.ai) - EU-hosted AI workspace with multi-model chat, agents and workflows for business teams
 - [AGNT](https://agnt.gg) - Local-first desktop workspace for building and running agents, with visual workflows, memory and MCP connections
 - [Aident Loadout](https://aident.ai) - MCP access to 1,000+ apps for AI agents, with a credential vault and an audit trail
+- [Altworthy](https://altworthy.com/agents) - Hosted MCP server for finding alternatives to Big Tech apps and comparing ownership, pricing and licenses with dated sources
 - [Anchor Browser](https://anchorbrowser.io) - Cloud Chromium for browser agents, with repeatable task runs that call AI only when a step needs it
 - [Anyway](https://anyway.sh/agents) - Agent wallets with server-side spending caps that pay for APIs per call over x402
 - [API.market MCP Gateway](https://api.market/mcp) - Hosted MCP server that lets AI agents search, inspect and call APIs from the API.market catalogue
