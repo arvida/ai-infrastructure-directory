@@ -88,6 +88,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Hyperbrowser](https://www.hyperbrowser.ai) - Cloud browsers, sandboxes and web data APIs for AI agents, on one credit balance
 - [Kernel](https://www.kernel.sh) - Open-source cloud browsers for web agents, billed by memory used, with nothing charged while idle
 - [kosa8](https://kosa8.com) - MicroVM sandboxes for AI agents with checkpoints, forks, a host-side key broker and a hash-chained audit log
+- [Kuasar Sandbox](https://github.com/kuasar-sandbox/kuasar-sandbox) - Open-source, self-hosted MicroVM sandboxes for stateful AI agents with an E2B-compatible API, memory and filesystem pause/resume, and on-demand image and snapshot loading
 - [Laminar](https://laminar.sh) - Open-source agent observability with traces, failure detection and evals
 - [Langdock](https://www.langdock.com) - GDPR-compliant enterprise AI platform with multi-LLM access and agents
 - [LangGraph](https://www.langchain.com/langgraph) - Low-level framework for building stateful, long-running AI agents with graph-based orchestration
