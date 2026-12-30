@@ -58,7 +58,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Box by Simular](https://box.simular.ai) - Cloud Linux desktop with Chrome and a shell that any AI agent can use as a remote MCP server
 - [boxfork](https://boxfork.dev) - Open-source, self-hosted sandboxes for AI agents that you can snapshot and fork, on CPU or GPU
 - [Brewser](https://brewser.ai) - A browser on your own server that AI agents drive over MCP, with a link to take over for logins and codes
-- [Browsa](https://browsa.io) - Cloud Chromium for AI agents, driven with Playwright, Puppeteer or MCP, or by a plain-language task that returns JSON
+- [Browsa](https://browsa.io) - Cloud browsers for AI agents, driven with Playwright, Puppeteer or MCP, or by a plain-language task that returns JSON
 - [Browser Use](https://browser-use.com) - Open-source library and hosted cloud browsers that let AI agents automate websites
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for AI agents with stealth mode, proxies, and session management
 - [Burr](https://burr.apache.org/) - Build stateful AI agents and applications as state machines, with a built-in tracing UI
