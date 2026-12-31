@@ -372,6 +372,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [DeepInfra](https://deepinfra.com/) - Inference cloud for 200+ models: serverless API, dedicated GPUs and customer-owned B300 clusters. SOC 2 and ISO 27001
 - [DeepSeek](https://platform.deepseek.com) - Cost-effective inference API with OpenAI-compatible endpoints and open-weight models
 - [DigitalOcean Inference Engine](https://www.digitalocean.com/products/inference-engine) - DigitalOcean's managed inference: serverless LLM and image APIs, dedicated GPU endpoints and batch jobs
+- [DODO Code](https://dodocode.top/tools/api-example) - Metered text inference API with a browser tool that generates cURL, Python and Node.js examples without sending a request
 - [Eden AI](https://www.edenai.co) - OpenAI-compatible gateway to around 1,000 LLMs and expert models from 50+ providers, with an EU-only endpoint
 - [Eldrim Compute](https://eldrim.ai) - OpenAI-compatible API for open models on Swedish compute, with residency rules and per-request route records
 - [Enverge](https://enverge.ai) - On-demand NVIDIA GPUs on surplus renewable energy, from DGX Spark to B300, billed by the minute
