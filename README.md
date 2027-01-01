@@ -7,21 +7,21 @@
 
 # AI Infrastructure Directory
 
-A directory of 564 AI infrastructure tools: inference APIs, vector databases, agent frameworks, observability, fine-tuning, audio, and more. Every entry is reviewed and maintained by hand.
+A directory of 576 AI infrastructure tools: inference APIs, vector databases, agent frameworks, observability, fine-tuning, audio, and more. Every entry is reviewed and maintained by hand.
 
 Data from [infrabase.ai](https://infrabase.ai), where each tool has a detail page with pricing, compliance data, and alternatives. Licensed [CC-BY-4.0](LICENSE).
 
 ⭐ If you find this list useful, star the repo so other developers can find it too.
 
-*Updated 2026-12-29. Missing a tool? Open a PR or use the [submit form](https://infrabase.ai/submit), see [Contributing](#contributing).*
+*Updated 2027-01-01. Missing a tool? Open a PR or use the [submit form](https://infrabase.ai/submit), see [Contributing](#contributing).*
 
 ## Contents
 
-- [🕵️‍♀️ Agents](#agents) (142)
+- [🕵️‍♀️ Agents](#agents) (152)
 - [🔊 Audio](#audio) (43)
 - [🧠 Fine-tuning](#fine-tuning) (26)
 - [🏗️ Frameworks & Stacks](#frameworks--stacks) (56)
-- [🤖 Inference APIs](#inference-apis) (218)
+- [🤖 Inference APIs](#inference-apis) (220)
 - [🎬 Media Generation](#media-generation) (20)
 - [📊 Observability & Analytics](#observability--analytics) (78)
 - [✍️ Prompt engineering](#prompt-engineering) (12)
@@ -38,8 +38,10 @@ Data from [infrabase.ai](https://infrabase.ai), where each tool has a detail pag
 AI agents are LLM applications designed to perform tasks independently or alongside other AIs and humans. They range from simple functions like web searches to complex ones like building web applications and conducting research. Here you find frameworks for building agents, platforms for deploying and hosting them, and tools for orchestrating agent workflows. [Browse with filters on infrabase.ai](https://infrabase.ai/agents)
 
 - [402cron](https://402cron.com) - Scheduled, signed HTTP delivery for autonomous agents, paid per attempt with x402
+- [ACK](https://ack.now/) - Email inboxes for AI agents: receive, reply in thread and draft for approval over a REST API or MCP
 - [AG2](https://www.ag2.ai) - Community-driven multi-agent framework forked from AutoGen with backward-compatible API
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane that runs OpenClaw and Hermes agents on your own Kubernetes, reached from Slack and Teams
+- [Agentivity](https://www.agentivity.io) - No-code platform to build AI agents, agent teams and workflows, hosted or self-hosted under the Elastic License
 - [AgentMail](https://www.agentmail.to) - Email inbox API for AI agents: each agent gets its own address to send, receive and reply
 - [AgentOps](https://www.agentops.ai/) - Build compliant AI agents with observability, evals, and replay analytics
 - [AgentsKit](https://www.agentskit.io) - Open-source TypeScript ecosystem for building, distributing and operating AI agents without provider lock-in
@@ -54,11 +56,13 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [AutoGen](https://microsoft.github.io/autogen/) - Microsoft's multi-agent framework, in maintenance mode since 2026; Microsoft points new projects to Agent Framework
 - [BenchGen](https://benchgen.com) - Simulated environments for benchmarking AI agents on multi-step tasks, with trajectory-level scoring
 - [Bird Mailbox API](https://bird.com/en-gb/mailbox-api) - Inbox API for AI agents: claim an @inbox.ai or custom-domain address in one call and answer from code
+- [BlinkVM](https://blinkvm.dev/) - MicroVM sandboxes for AI agents, billed per second, with an open-source engine you can self-host
 - [Bowmark](https://bowmark.ai) - MCP server that turns websites into typed functions AI agents call to read data and take actions
 - [Box by Simular](https://box.simular.ai) - Cloud Linux desktop with Chrome and a shell that any AI agent can use as a remote MCP server
 - [boxfork](https://boxfork.dev) - Open-source, self-hosted sandboxes for AI agents that you can snapshot and fork, on CPU or GPU
+- [Brethof Keel](https://brethof.com/keel/) - Self-hosted memory that shares rules, decisions and session history across your AI agent apps
 - [Brewser](https://brewser.ai) - A browser on your own server that AI agents drive over MCP, with a link to take over for logins and codes
-- [Browsa](https://browsa.io) - Cloud Chromium for AI agents, driven with Playwright, Puppeteer or MCP, or by a plain-language task that returns JSON
+- [Browsa](https://browsa.io) - Cloud browsers for AI agents, driven with Playwright, Puppeteer or MCP, or by a plain-language task that returns JSON
 - [Browser Use](https://browser-use.com) - Open-source library and hosted cloud browsers that let AI agents automate websites
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for AI agents with stealth mode, proxies, and session management
 - [Burr](https://burr.apache.org/) - Build stateful AI agents and applications as state machines, with a built-in tracing UI
@@ -86,6 +90,8 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [ESNC](https://esnc.me) - One API and remote MCP server for agent sandboxes, cloud browsers and desktop VMs, billed per call
 - [Eurobase Sandboxes](https://eurobase.dev/products/sandboxes) - Virtual machines in Europe where coding agents work on your repository and open pull requests
 - [FalsifyLab](https://falsifylab.com/) - MCP server giving AI agents live financial and on-chain data tools
+- [Farlook](https://farlook.dev) - Web search, extraction and crawling API for AI agents, with page monitoring and research reports
+- [Firecrawl](https://www.firecrawl.dev) - Search and scrape API that turns web pages into Markdown or JSON for AI agents
 - [Fixie](https://www.fixie.ai/) - The fastest way to build conversational AI agents
 - [Google ADK](https://google.github.io/adk-docs/) - Open-source agent development kit from Google for building multi-agent systems
 - [gpyou](https://gpyou.ai) - Infrastructure for AI agents: Linux desktops, inboxes, GPUs and an EU model gateway, with spend limits per agent
@@ -105,6 +111,7 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Langroid](https://langroid.github.io/langroid/) - Multi-agent LLM framework using message-based task delegation inspired by the Actor model
 - [Letta](https://www.letta.com) - Framework for building stateful AI agents with persistent memory, formerly MemGPT
 - [LiveKit Agents](https://docs.livekit.io/agents/) - Open-source framework for building real-time voice and multimodal AI agents over WebRTC
+- [Lizard](https://lizard.build) - Firecracker microVM sandboxes for AI agents and CI runners, billed per second with unlimited free starts
 - [Lobu](https://lobu.ai) - Open-source context layer where AI agents share company records, memory and approval rules
 - [Locus](https://paywithlocus.com) - One balance for 17,900+ agent tools, billed to each of your customers with your markup and per-key budgets
 - [looot](https://looot.ai) - One key and one prepaid balance for an AI agent to call 90+ data providers per call, priced before each run
@@ -131,10 +138,12 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [OpenMail](https://openmail.sh) - EU-hosted email inboxes for AI agents, with replies pushed over webhook or WebSocket
 - [Openspender](https://openspender.com) - Payment router for AI agents: pay per request across LLM APIs and tools from a self-custodial wallet
 - [Outcrawl](https://outcrawl.ai) - Scrape, search and cloud browser API for AI agents
+- [PageFacet](https://pagefacet.dev/) - Web data API that returns Markdown, screenshots, design tokens and JSON from a public URL
 - [past.dev](https://past.dev) - Context and memory API that captures work history and serves it back to agents over REST and MCP
 - [PC Place](https://pc.place) - Always-on Linux PCs for AI agents, with GPUs by the job, a watchable desktop and E2B-compatible SDKs
 - [Phinite AI](https://www.phinite.ai) - Platform to build, run, trace and govern AI agents inside business processes, with a Python tool studio
 - [Phonebox](https://phonebox.dev) - Cloud Android phones that AI agents start, read and control over MCP, a CLI, an SDK or REST
+- [Postfleet](https://postfleet.ai/) - Email inboxes for AI agents that screen inbound mail for prompt injection and return it as JSON
 - [PrivateClawd](https://privateclawd.com) - Managed cloud hosting for OpenClaw AI agents with dedicated VMs, browser automation, and messaging integrations
 - [PromptLeo](https://promptleo.com/) - No-code AI digital employees (Support, SDR, Research, Ops) built on open agent models, EU-hosted
 - [PuppyOne](https://www.puppyone.ai) - Git-versioned context drive for AI agents, with per-agent scoped access over MCP, CLI, Git and SSH
@@ -162,9 +171,10 @@ AI agents are LLM applications designed to perform tasks independently or alongs
 - [Solari](https://www.getsolari.com) - Cloud browsers, code sandboxes and Linux desktops for AI agents behind one API
 - [SpecStream](https://specstream.ai) - Web search and page extraction API for agents, with sources on every answer
 - [Stagehand](https://www.stagehand.dev) - AI-powered browser automation framework with natural language actions, extraction, and observation
-- [StaticBox](https://staticbox.co) - Hosted Chrome for AI agents that keeps your logins, with a password and 2FA vault and live take-over
+- [StaticBox](https://staticbox.co/?ref=infrabase) - Hosted Chrome for AI agents that keeps your logins, with a password and 2FA vault and live take-over
 - [Steel](https://steel.dev) - Open-source cloud browsers for AI agents, billed per browser hour, with proxies and CAPTCHA solving
 - [Superagent](https://superagent.sh/) - Prototype and deploy agents powered by large language models
+- [Superaligned](https://superaligned.to) - Open-source memory layer that gives Claude Code, Codex, Cursor and other MCP clients the same long-term memory
 - [Switch AI](https://www.switchagents.ai) - Run AI agents from any vendor alongside your team in Slack, Teams or Discord, then test and cost them
 - [TestMu AI Browser Cloud](https://www.testmuai.com/browser-cloud/) - Real Chrome sessions in the cloud for AI agents, with a localhost tunnel and full session replay
 - [TestMu Embody](https://www.testmuai.com/embody/) - Agent sandbox with Linux and macOS machines, real iPhones and Android phones, and a cloud Chrome behind one MCP server
@@ -192,7 +202,7 @@ Generative AI audio models create realistic text-to-speech voices and music, off
 - [Deepgram](https://deepgram.com/) - Build Voice AI into your apps
 - [Eleven Labs](https://elevenlabs.io/) - Natural Text to Speech & AI Voice Generator
 - [Fish Audio](https://fish.audio) - Text-to-speech and voice cloning API, with Fish Speech weights published under a research licence
-- [Giggy](https://giggy.ai) - Text-to-speech and speech-to-text API with free batch mode and prepaid credits
+- [Giggy](https://giggy.ai) - Text-to-speech and speech-to-text API with free voice cloning, billed per character from $0.60 per 1M
 - [Gladia](https://www.gladia.io) - Fast speech-to-text API with real-time transcription and speaker diarization
 - [Gradium](https://gradium.ai) - Text-to-speech, speech-to-text and voice translation API from a Paris-based voice AI company
 - [Hume AI](https://www.hume.ai) - Audio decision model: ask questions about a recording, get a probability for each answer
@@ -413,7 +423,8 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Infercom](https://infercom.ai) - European sovereign AI inference with OpenAI-compatible APIs hosted in EU datacenters
 - [inference shell](https://inference.sh) - One API key for any AI model, with skills, agents and a CLI
 - [Inference.net](https://inference.net) - OpenAI-compatible API for open-weight models, with monthly passes for coding agents
-- [INGATE](https://www.ingate.de/en/bare-metal/gpu-server) - Dedicated NVIDIA GPU servers in Munich, from RTX 4000 Ada to H100 NVL and RTX PRO 6000, rented by the month
+- [Infron](https://infron.ai) - OpenAI-compatible router over 600+ model listings, with per-request provider ranking and explicit fallback lists
+- [INGATE](https://www.ingate.de/en/bare-metal/gpu-server) - Dedicated NVIDIA GPU servers in Munich, from RTX PRO 4000 Blackwell to H100 NVL and RTX PRO 6000, rented by the month
 - [IONOS AI Model Hub](https://cloud.ionos.com/managed/ai-model-hub) - OpenAI-compatible API for open-weight LLMs and image models, hosted in IONOS EU data centers
 - [IonRouter](https://ionrouter.io) - High-throughput inference API with OpenAI-compatible access to open-source models at half market rate
 - [Jina AI](https://jina.ai) - Search APIs for embeddings, reranking, and web-to-markdown conversion
@@ -439,6 +450,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Mapika Decider](https://github.com/Mapika/decider) - Open-weight decision models fine-tuned from Qwen3.5: choices, scores and yes/no probabilities from one forward pass
 - [Melious AI](https://melious.ai) - European inference API serving 60+ open-weight models on OpenAI- and Anthropic-compatible endpoints
 - [Meriarc Token](https://token.meriarc.com) - One OpenAI-compatible endpoint for 54 models, billed in prepaid credits
+- [Meshive](https://meshive.ai) - Per-minute GPU pods on RTX 5090 and RTX PRO Blackwell cards, plus an OpenAI-compatible serverless API
 - [Meta Model API](https://dev.meta.ai/products/meta-model-api) - Meta's OpenAI-compatible API for its Muse models: 1M-context Muse Spark, image, transcription and SAM
 - [Miapi](https://miapi.uk) - Web-grounded AI answers API with citations, OpenAI-compatible, pay-per-query pricing
 - [Microsoft Foundry Models](https://azure.microsoft.com/en-us/products/ai-foundry/models/) - Azure's serverless API for OpenAI, Grok, DeepSeek, Kimi, Llama and other models, billed per token
@@ -520,7 +532,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Token360](https://www.token360.ai) - OpenAI-compatible API for video, image and language models from many providers, with tenant-wide key controls
 - [TokensMind](https://tokensmind.ai) - Unified OpenAI-compatible API gateway to 100+ models across providers
 - [Tokenware](https://tokenware.ai/) - Unified OpenAI-compatible API to 200+ models with smart routing and failover
-- [TrueOpen](https://platform.trueopen.ai) - OpenAI-compatible API for uncensored open-weight text, image, speech and video models with zero data retention
+- [TrueOpen](https://platform.trueopen.ai) - OpenAI-compatible API for text, images, speech and video on EU GPUs with zero retention of prompts and outputs
 - [TrustedTokens](https://trustedtokens.eu) - OpenAI-compatible inference on open-weights models, run on TNG's own GPUs in Germany
 - [TrustRoute](https://trustroute.ch) - OpenAI-compatible LLM gateway hosted in Switzerland, with per-workload rules on which models data may reach
 - [TypeSafe Jev](https://typesafe.ai) - Hosted decision model that returns typed choices, scores and yes/no answers with calibrated confidence
@@ -708,6 +720,7 @@ Tools headquartered in the EU, with GDPR compliance as stated by the vendor and 
 | Tool | HQ | GDPR | What it does |
 |---|---|---|---|
 | [Cortecs AI](https://cortecs.ai) | AT | yes | llm-router |
+| [Agentivity](https://www.agentivity.io) | BE |  | agent-platform |
 | [Enoki](https://enokilabs.ai) | BE |  | llm-evaluation |
 | [402cron](https://402cron.com) | BG |  | agent-platform |
 | [NEOXIS](https://neoxis.ai) | BG | yes | gpu-compute |
@@ -780,6 +793,7 @@ Tools headquartered in the EU, with GDPR compliance as stated by the vendor and 
 | [TensorX](https://tensorx.ai) | IE | yes | hosted-inference-api |
 | [Regolo](https://regolo.ai) | IT | yes | hosted-inference-api |
 | [Solheim AI](https://solheim.ai) | IT | yes | hosted-inference-api |
+| [Superaligned](https://superaligned.to) | IT |  | agent-memory |
 | [Webclaw](https://webclaw.io) | IT |  | ai-browser-automation |
 | [Agent Barn](https://agentbarn.dev) | LT |  | agent-platform |
 | [OpenMail](https://openmail.sh) | LT | yes | agent-email |
@@ -799,6 +813,7 @@ Tools headquartered in the EU, with GDPR compliance as stated by the vendor and 
 | [Weaviate](https://weaviate.io/) | NL | yes | vector-database |
 | [WebCrawlerAPI](https://webcrawlerapi.com) | NL |  | ai-browser-automation |
 | [Aurora Inference](https://aurorainfra.ai/products/inference) | PL |  | hosted-inference-api |
+| [Brethof Keel](https://brethof.com/keel/) | PL |  | agent-memory |
 | [Clipwright](https://clipwright.io) | PL |  | video-generation-api |
 | [Eurobase Sandboxes](https://eurobase.dev/products/sandboxes) | PL |  | agent-sandbox |
 | [LLM Tech](https://llmtech.eu) | PL | yes | hosted-inference-api |
